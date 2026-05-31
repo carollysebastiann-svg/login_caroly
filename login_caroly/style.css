@@ -1,0 +1,355 @@
+body{
+    margin: 0;
+    padding: 0;
+
+    font-family: 'Poppins', sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #dbeafe,
+        #fef9c3
+    );
+
+    min-height: 100vh;
+}
+
+
+/* =========================
+   BOX
+========================= */
+
+.container,
+.login-box{
+
+    width: 500px;
+
+    margin: 50px auto;
+
+    background: rgba(255,255,255,0.9);
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.1);
+
+    border: 3px dashed #93c5fd;
+}
+
+
+/* =========================
+   JUDUL
+========================= */
+
+h2, h3{
+
+    text-align: center;
+
+    color: #5b7c99;
+
+    margin-bottom: 10px;
+}
+
+
+h2::after,
+h3::after{
+
+    content: " ✨🧸🌼";
+}
+
+
+/* =========================
+   LOGIN TEXT
+========================= */
+
+.welcome{
+
+    text-align: center;
+
+    color: #7c8aa5;
+
+    margin-bottom: 20px;
+}
+
+
+.cute-text{
+
+    text-align: center;
+
+    margin-top: 20px;
+
+    color: #7c8aa5;
+
+    font-size: 14px;
+}
+
+
+.emoji{
+
+    text-align: center;
+
+    font-size: 45px;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   INPUT
+========================= */
+
+input{
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin-top: 12px;
+
+    border-radius: 15px;
+
+    border: 2px solid #bfdbfe;
+
+    background: #fefce8;
+
+    box-sizing: border-box;
+
+    font-size: 15px;
+}
+
+
+input:focus{
+
+    outline: none;
+
+    border: 2px solid #60a5fa;
+
+    background: white;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+button{
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin-top: 15px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background: #93c5fd;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+button:hover{
+
+    background: #60a5fa;
+
+    transform: scale(1.03);
+}
+
+
+/* =========================
+   LINK BUTTON
+========================= */
+
+.btn{
+
+    display: inline-block;
+
+    padding: 10px 15px;
+
+    background: #fde68a;
+
+    color: #5b5b5b;
+
+    text-decoration: none;
+
+    border-radius: 15px;
+
+    margin-bottom: 15px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+.btn:hover{
+
+    background: #fcd34d;
+
+    transform: scale(1.05);
+}
+
+
+/* =========================
+   LOGOUT
+========================= */
+
+.logout{
+
+    background: #fca5a5;
+}
+
+
+.logout:hover{
+
+    background: #f87171;
+}
+
+
+/* =========================
+   TABLE
+========================= */
+
+table{
+
+    width: 100%;
+
+    margin-top: 20px;
+
+    border-collapse: collapse;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+}
+
+
+table th{
+
+    background: #93c5fd;
+
+    color: white;
+
+    padding: 12px;
+}
+
+
+table td{
+
+    background: white;
+
+    padding: 12px;
+
+    border-bottom: 1px solid #eee;
+
+    text-align: center;
+
+    vertical-align: middle;
+}
+
+
+table tr:hover td{
+
+    background: #fef9c3;
+}
+
+
+/* =========================
+   TOMBOL EDIT HAPUS
+========================= */
+
+table a{
+
+    text-decoration: none;
+
+    padding: 8px 12px;
+
+    border-radius: 12px;
+
+    color: white;
+
+    font-size: 13px;
+
+    display: inline-block;
+
+    margin: 2px;
+
+    transition: 0.3s;
+}
+
+
+table a:hover{
+
+    transform: scale(1.05);
+}
+
+
+table a:first-child{
+
+    background: #60a5fa;
+}
+
+
+table a:last-child{
+
+    background: #f87171;
+}
+
+
+/* =========================
+   ANIMASI
+========================= */
+
+.container,
+.login-box{
+
+    animation: naik 1s ease;
+}
+
+
+@keyframes naik{
+
+    from{
+
+        opacity: 0;
+
+        transform: translateY(30px);
+    }
+
+    to{
+
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width: 600px){
+
+    .container,
+    .login-box{
+
+        width: 90%;
+    }
+
+    table{
+
+        font-size: 12px;
+    }
+
+}
